@@ -1,0 +1,184 @@
+[
+  {
+    "mode": "word",
+    "correct": 7,
+    "total": 14,
+    "cases": [
+      {
+        "query": "Où lire le numéro d’inventaire ?",
+        "expected": "EQ-01",
+        "actual": "EQ-01",
+        "correct": true
+      },
+      {
+        "query": "Prochaine maintenance préventive",
+        "expected": "EQ-02",
+        "actual": "EQ-02",
+        "correct": true
+      },
+      {
+        "query": "Comment emprunter du matériel ?",
+        "expected": "EQ-03",
+        "actual": null,
+        "correct": false
+      },
+      {
+        "query": "Où archiver le rapport PDF ?",
+        "expected": "EQ-04",
+        "actual": "EQ-04",
+        "correct": true
+      },
+      {
+        "query": "Planning des formations",
+        "expected": "EQ-05",
+        "actual": "EQ-05",
+        "correct": true
+      },
+      {
+        "query": "Comment signaler une panne ?",
+        "expected": "EQ-06",
+        "actual": "EQ-06",
+        "correct": true
+      },
+      {
+        "query": "inventare",
+        "expected": "EQ-01",
+        "actual": null,
+        "correct": false
+      },
+      {
+        "query": "formatons",
+        "expected": "EQ-05",
+        "actual": null,
+        "correct": false
+      },
+      {
+        "query": "archivr le raport",
+        "expected": "EQ-04",
+        "actual": null,
+        "correct": false
+      },
+      {
+        "query": "empruntr",
+        "expected": "EQ-03",
+        "actual": null,
+        "correct": false
+      },
+      {
+        "query": "Recette de cuisine",
+        "expected": null,
+        "actual": "EQ-03",
+        "correct": false
+      },
+      {
+        "query": "",
+        "expected": null,
+        "actual": null,
+        "correct": true
+      },
+      {
+        "query": "Quel est le dosage ?",
+        "expected": null,
+        "actual": "EQ-05",
+        "correct": false
+      },
+      {
+        "query": "Météo demain",
+        "expected": null,
+        "actual": null,
+        "correct": true
+      }
+    ]
+  },
+  {
+    "mode": "char_wb",
+    "correct": 14,
+    "total": 14,
+    "cases": [
+      {
+        "query": "Où lire le numéro d’inventaire ?",
+        "expected": "EQ-01",
+        "actual": "EQ-01",
+        "correct": true
+      },
+      {
+        "query": "Prochaine maintenance préventive",
+        "expected": "EQ-02",
+        "actual": "EQ-02",
+        "correct": true
+      },
+      {
+        "query": "Comment emprunter du matériel ?",
+        "expected": "EQ-03",
+        "actual": "EQ-03",
+        "correct": true
+      },
+      {
+        "query": "Où archiver le rapport PDF ?",
+        "expected": "EQ-04",
+        "actual": "EQ-04",
+        "correct": true
+      },
+      {
+        "query": "Planning des formations",
+        "expected": "EQ-05",
+        "actual": "EQ-05",
+        "correct": true
+      },
+      {
+        "query": "Comment signaler une panne ?",
+        "expected": "EQ-06",
+        "actual": "EQ-06",
+        "correct": true
+      },
+      {
+        "query": "inventare",
+        "expected": "EQ-01",
+        "actual": "EQ-01",
+        "correct": true
+      },
+      {
+        "query": "formatons",
+        "expected": "EQ-05",
+        "actual": "EQ-05",
+        "correct": true
+      },
+      {
+        "query": "archivr le raport",
+        "expected": "EQ-04",
+        "actual": "EQ-04",
+        "correct": true
+      },
+      {
+        "query": "empruntr",
+        "expected": "EQ-03",
+        "actual": "EQ-03",
+        "correct": true
+      },
+      {
+        "query": "Recette de cuisine",
+        "expected": null,
+        "actual": null,
+        "correct": true
+      },
+      {
+        "query": "",
+        "expected": null,
+        "actual": null,
+        "correct": true
+      },
+      {
+        "query": "Quel est le dosage ?",
+        "expected": null,
+        "actual": null,
+        "correct": true
+      },
+      {
+        "query": "Météo demain",
+        "expected": null,
+        "actual": null,
+        "correct": true
+      }
+    ]
+  }
+]

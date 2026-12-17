@@ -1,0 +1,8 @@
+[
+  {"id":"EQ-01","title":"Inventaire","text":"Étiquetage du matériel. Le numéro d’inventaire figure sur l’étiquette bleue du châssis. Relever aussi le numéro de série."},
+  {"id":"EQ-02","title":"Maintenance préventive","text":"La date de la prochaine maintenance préventive se trouve dans le calendrier de l’atelier. Filtrer par appareil."},
+  {"id":"EQ-03","title":"Prêt de matériel","text":"Pour emprunter un équipement de démonstration, remplir le bon de prêt et indiquer la date de retour."},
+  {"id":"EQ-04","title":"Compte rendu","text":"Après une intervention, archiver le rapport au format PDF dans le dossier de l’appareil. Conserver la référence du ticket."},
+  {"id":"EQ-05","title":"Formation","text":"Le planning des formations techniques est publié le lundi dans l’espace pédagogique du service."},
+  {"id":"EQ-06","title":"Signalement","text":"Pour signaler une panne fictive, ouvrir un ticket de maintenance corrective. Ajouter le code erreur et la salle."}
+]
